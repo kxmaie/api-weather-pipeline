@@ -1,0 +1,13 @@
+dbt_weather:
+  outputs:
+    dev:
+      account: bl16247.me-central2.gcp
+      database: WEATHER_DB
+      password: dbt_password
+      role: ACCOUNTADMIN
+      schema: RAW
+      threads: 1
+      type: snowflake
+      user: DBT_MOMEN
+      warehouse: WEATHER_DW
+  target: dev
