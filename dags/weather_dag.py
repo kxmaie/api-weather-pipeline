@@ -41,8 +41,8 @@ def fetch_weather(governate, filename):
 def connect_to_snoflake():
     conn = snowflake.connector.connect(
         user='DBT_MOMEN',
-        password='dbt_password',  # تأكد إنها الباسورد الصح
-        account='bl16247.me-central2.gcp',  # من غير .snowflakecomputing.com
+        password='dbt_password',   
+        account='bl16247.me-central2.gcp',  
         warehouse='WEATHER_DW',
         database='WEATHER_DB',
         schema='RAW',
